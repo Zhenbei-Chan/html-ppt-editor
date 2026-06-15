@@ -14,7 +14,7 @@ Testing and acceptance. The project is ready for public GitHub source sharing as
 
 ## Latest Completed Task
 
-- `T-926`: Added real sample validation record, refreshed open source audit, and documented the 1.1 roadmap decision.
+- `T-927`: Ran the 0.1 validation gate check. Automated tests pass, built-in samples are covered by smoke tests, and real sample validation is blocked at 0/15 samples.
 
 ## Confirmed Open Source Files
 
@@ -35,6 +35,8 @@ Testing and acceptance. The project is ready for public GitHub source sharing as
 
 - Static contract tests: PASS.
 - Browser behavior tests: PASS.
+- Built-in sample smoke coverage: PASS through browser behavior tests.
+- Real sample validation: BLOCKED, 0/15 samples available.
 - Developer-mode package rebuilt at `dist/html-ppt-editor-dev-v0.1.0.zip`.
 
 ## Release Caveat
@@ -45,4 +47,4 @@ Some early internal Chinese workflow notes are legacy artifacts and may require 
 
 ## Next Action
 
-Complete the 15-row real sample validation table in `docs/SAMPLE_VALIDATION.md`. Fix any P0/P1 findings before changing the release wording from alpha to stable.
+Add 15 real AI-generated HTML PPT samples to local `validation-samples/`, then complete the table in `docs/SAMPLE_VALIDATION.md`. Fix any P0/P1 findings before changing the release wording from alpha to stable or starting 1.1 feature development.
