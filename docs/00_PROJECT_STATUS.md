@@ -14,7 +14,7 @@ Testing and acceptance. The project is ready for public GitHub source sharing as
 
 ## Latest Completed Task
 
-- `T-925`: GitHub README split into separate English and Chinese documents.
+- `T-926`: Added real sample validation record, refreshed open source audit, and documented the 1.1 roadmap decision.
 
 ## Confirmed Open Source Files
 
@@ -24,6 +24,8 @@ Testing and acceptance. The project is ready for public GitHub source sharing as
 - `CONTRIBUTING.md`
 - `SECURITY.md`
 - `INSTALL_DEV.md`
+- `docs/SAMPLE_VALIDATION.md`
+- `docs/10_ROADMAP.md`
 - `manifest.json`
 - `assets/icons/*`
 - `vendor/html2canvas.min.js`
@@ -43,4 +45,4 @@ Some early internal Chinese workflow notes are legacy artifacts and may require 
 
 ## Next Action
 
-Continue sample validation and keep the GitHub release wording aligned with the current early-prototype status.
+Complete the 15-row real sample validation table in `docs/SAMPLE_VALIDATION.md`. Fix any P0/P1 findings before changing the release wording from alpha to stable.

@@ -95,6 +95,9 @@ The zip is a local test artifact. For open source development, load the reposito
 
 This repository is prepared for public GitHub release, but the project is still an early prototype. Before a stable release, validate it with the target 15 real HTML PPT samples.
 
+- Sample validation: [docs/SAMPLE_VALIDATION.md](docs/SAMPLE_VALIDATION.md)
+- Roadmap: [docs/10_ROADMAP.md](docs/10_ROADMAP.md)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

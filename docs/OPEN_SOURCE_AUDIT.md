@@ -54,6 +54,7 @@ Known design risk:
 Public-facing files are present:
 
 - `README.md`
+- `README.zh-CN.md`
 - `INSTALL_DEV.md`
 - `LICENSE`
 - `CONTRIBUTING.md`
@@ -62,8 +63,10 @@ Public-facing files are present:
 - `assets/icons/*`
 - `tests/*`
 - `design/*`
+- `docs/SAMPLE_VALIDATION.md`
+- `docs/10_ROADMAP.md`
 
-Internal workflow files exist locally. Some early Chinese notes are legacy artifacts with encoding issues and should not be treated as official external documentation until cleaned.
+Internal workflow files exist locally. The public documentation entry points should stay focused on the README files, installation guide, contribution/security docs, sample validation record, and roadmap.
 
 ## Verification
 
@@ -104,3 +107,10 @@ Recommended positioning:
 ```text
 Early prototype for visually editing AI-generated HTML PPT files.
 ```
+
+## Remaining Work Before Stable Release
+
+- Complete 15/15 real sample validation using `docs/SAMPLE_VALIDATION.md`.
+- Run a real Chrome extension end-to-end installation test, not only automated browser tests.
+- Keep the release wording as `alpha` until all sample validation rows pass.
+- Treat image replacement, reversible module hiding, and section/floor sorting as 1.1 candidates, not as current release blockers.

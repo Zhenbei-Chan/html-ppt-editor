@@ -95,6 +95,9 @@ dist/html-ppt-editor-dev-v0.1.0.zip
 
 本仓库已按公开 GitHub 项目整理，但目前仍是早期原型。稳定版发布前，需要用目标 15 个真实 HTML PPT 样本完成验证。
 
+- 真实样本验收：[docs/SAMPLE_VALIDATION.md](docs/SAMPLE_VALIDATION.md)
+- 版本路线图：[docs/10_ROADMAP.md](docs/10_ROADMAP.md)
+
 ## 许可证
 
 MIT。详见 [LICENSE](LICENSE)。
