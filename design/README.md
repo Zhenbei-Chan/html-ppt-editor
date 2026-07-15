@@ -1,62 +1,30 @@
-# HTML-PPT Editor Design Handoff
+# HTML-PPT Editor 设计交接
 
-本目录是交给 Codex / AI 编程工具的 UI 设计交接包。目标是把已生成的界面效果图转化为可执行的开发输入。
+本目录用于 1.1 工作区的视觉和交互交接。
 
-## 使用方式
+## 规范优先级
 
-建议在 Codex 中按以下顺序阅读：
+发生冲突时按以下顺序执行：
 
-1. `screen-spec.md`
-2. `components.md`
-3. `interaction-spec.md`
-4. `design-tokens.json`
-5. `acceptance-checklist.md`
-6. `codex-prompt.md`
-7. `screenshots/*.png`
+1. docs/02_PRD.md
+2. docs/03_UX_FLOW.md
+3. docs/04_UI_SPEC.md
+4. design/interaction-spec.md
+5. design/components.md
+6. design/design-tokens.json
+7. design/screenshots
 
-## 文件说明
-
-| 文件 | 用途 |
-|---|---|
-| `design-tokens.json` | 颜色、字体、圆角、间距、阴影、布局尺寸 |
-| `screen-spec.md` | 关键界面说明 |
-| `components.md` | 组件拆分和状态说明 |
-| `interaction-spec.md` | 交互规则 |
-| `acceptance-checklist.md` | UI 和交互验收清单 |
-| `codex-prompt.md` | 可直接复制给 Codex 的开发提示词 |
-| `figma-rebuild-guide.md` | 后续转 Figma 设计稿的重建说明 |
-| `screenshots/` | 当前生成的 UI 效果图参考 |
+screenshots 记录历史设计方向，只用于理解演示文稿编辑器的密度和视觉语言，不要求像素复刻，也不得覆盖当前功能范围。
 
 ## 设计目标
 
-HTML-PPT Editor 第一版界面服务于“直接改 HTML PPT”，不是网页管理后台，也不是复杂设计软件。
+- 原网页显示窗口是视觉主体。
+- 左右工作区与画布并列，不悬浮覆盖。
+- 当前对象真正可用的操作才出现。
+- 选中、文字编辑、预览三种状态明确。
+- 默认操作保守，结构性修改可撤销。
+- 1366×768 下核心命令无需滚动。
 
-核心原则：
+## 当前边界
 
-- 页面内容优先，不让工具遮挡主要编辑区。
-- 高频操作可见，低频操作收纳。
-- 编辑态、选中态、预览态必须清晰区分。
-- 操作尽量图形化，减少大段文字按钮。
-- 样式克制，接近演示文稿编辑器，而不是普通网页表单。
-
-## 当前包含的界面
-
-1. 插件弹窗
-2. 编辑器选中态
-3. 编辑器文字编辑态
-4. 预览与导出确认态
-
-## 开发边界
-
-第一版不要扩展以下能力：
-
-- AI 辅助改稿
-- 账号体系
-- 云同步
-- 图片替换
-- PDF / PPTX / 图片导出
-- 多选、组合、批量对齐、批量移动
-- 完整图层面板
-- 复杂吸附线
-- 模板库
-- 团队协作
+1.1 包含图片替换、隐藏恢复、页面和安全区块排序、HTML/PDF 导出。仍不包含 AI、账号、云协作、PPTX、多选组合和复杂动画编辑。

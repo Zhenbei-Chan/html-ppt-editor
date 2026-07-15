@@ -1,0 +1,53 @@
+name: Feature request
+description: Describe a user problem before proposing a new capability.
+title: "[Feature] "
+labels:
+  - enhancement
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Start with the editing problem and current workaround. The project does not add features only to match PowerPoint.
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: What are you trying to change or deliver?
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Concrete scenario
+      description: Include the HTML type, target object, and desired outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Current workaround
+      description: How do you solve this today, and what fails?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Describe the result rather than only a button or implementation.
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Product boundaries
+      options:
+        - label: This request does not require uploading private page content.
+          required: true
+        - label: I understand AI editing, accounts, cloud collaboration, PPTX, and complex multi-select are outside the current scope.
+          required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: References or redacted examples
+      description: Optional screenshots, products, or minimal HTML examples.

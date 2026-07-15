@@ -1,50 +1,56 @@
-# Project Status
+# HTML-PPT Editor 项目状态
 
-## Current Stage
+## 当前阶段
 
-Testing and acceptance. The project is ready for public GitHub source sharing as an early prototype, not as a stable production release.
+- 工作流阶段：Technical Plan / Task Breakdown
+- 目标版本：1.1
+- 发布状态：未完成
+- 最近完成：T-OS1 开源采用基础与反馈入口
+- 下一任务：T-929 IndexedDB 文件与草稿通路
 
-## Current Scope
+## 当前范围
 
-- Chrome extension for visually editing existing single-file HTML PPT files.
-- Main path: open local `.html` / `.htm` from the popup.
-- Secondary path: edit the current Chrome page when permissions allow it.
-- Export modified HTML and full-deck image-based PDF.
-- Local-only draft storage; no account, cloud sync, AI editing, PPTX export, or team collaboration.
+- 安全、可逆地编辑任意单文件 HTML 演示稿或长页面。
+- 1.1 包含能力感知编辑、图片替换、隐藏恢复、安全排序、HTML/PDF 导出。
+- 不包含 AI、账号/云协作、PPTX、多选组合和复杂动画编辑。
 
-## Latest Completed Task
+## 下一任务上下文
 
-- `T-927`: Ran the 0.1 validation gate check. Automated tests pass, built-in samples are covered by smoke tests, and real sample validation is blocked at 0/15 samples.
+- Required docs：本文件、docs/07_TASKS.md 的 T-929、PRD FR-01/07、Tech Plan 第 6 节。
+- Required code：popup.js、editor.js、editor-core.js 的草稿接口及相关测试。
+- 不读取：PDF、缩略图和文字格式模块，除非测试暴露关联问题。
 
-## Confirmed Open Source Files
+## 当前门槛
 
-- `README.md`
-- `README.zh-CN.md`
-- `LICENSE`
-- `CONTRIBUTING.md`
-- `SECURITY.md`
-- `INSTALL_DEV.md`
-- `docs/SAMPLE_VALIDATION.md`
-- `docs/10_ROADMAP.md`
-- `manifest.json`
-- `assets/icons/*`
-- `vendor/html2canvas.min.js`
-- `vendor/jspdf.umd.min.js`
+- 自动化：现有基线待新任务回归
+- 真实样本：0/15
+- 可用性测试：0/5
+- P0/P1：待重新评估
 
-## Last Verification
+## 本轮产品结论
 
-- Static contract tests: PASS.
-- Browser behavior tests: PASS.
-- Built-in sample smoke coverage: PASS through browser behavior tests.
-- Real sample validation: BLOCKED, 0/15 samples available.
-- Developer-mode package rebuilt at `dist/html-ppt-editor-dev-v0.1.0.zip`.
+- 产品核心从“给任意 DOM 增加工具栏”调整为“对未知 HTML 做安全、可逆、能力感知的修改”。
+- 属性面板按需展开，快捷工具栏按对象能力变化。
+- 1.1 基础开发与样本收集并行。
+- 版本完成必须同时通过 15 个真实样本和 5 名目标用户测试。
 
-## Release Caveat
+## 阻塞项
 
-Before marking the product as stable, validate 15/15 real AI-generated HTML PPT samples. Current public release wording should say "early prototype".
+- 缺少 15 个真实授权样本。
+- 安全隔离方案尚未完成技术验证。
+- 可用性测试需在功能和自动化稳定后执行。
 
-Some early internal Chinese workflow notes are legacy artifacts and may require encoding cleanup before they are presented as official external documentation. Public entry points should be `README.md`, `README.zh-CN.md`, `INSTALL_DEV.md`, `CONTRIBUTING.md`, `SECURITY.md`, and `LICENSE`.
+## 最近验证
 
-## Next Action
+- 2026-07-16：九阶段文档非空且无 TODO/TBD。
+- design-tokens.json 可解析。
+- git diff --check 通过。
+- 历史导出方式、侧栏尺寸和功能边界的冲突口径已清除。
+- 静态契约测试和浏览器行为测试通过。
+- GitHub Issue 表单与 CI YAML 校验通过。
+- 仓库搜索 Topics、分类标签和私密漏洞反馈已启用。
+- 样本与可用性测试招募：https://github.com/Zhenbei-Chan/html-ppt-editor/issues/1
 
-Add 15 real AI-generated HTML PPT samples to local `validation-samples/`, then complete the table in `docs/SAMPLE_VALIDATION.md`. Fix any P0/P1 findings before changing the release wording from alpha to stable or starting 1.1 feature development.
+## 下一步
+
+按任务顺序执行 T-929，不绕过 1.1 产品任务和验收门槛。
