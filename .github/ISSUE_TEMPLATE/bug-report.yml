@@ -1,0 +1,107 @@
+name: Bug report
+description: Report a reproducible editor, layout, save, or export problem.
+title: "[Bug] "
+labels:
+  - bug
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the Alpha. Do not attach confidential HTML. Use an anonymized or minimal reproduction.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I kept a backup of the original HTML.
+          required: true
+        - label: Any attached HTML, screenshots, or logs are safe to publish.
+          required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Other Chromium browser
+    validations:
+      required: true
+  - type: input
+    id: browser_version
+    attributes:
+      label: Browser version
+      placeholder: For example, Chrome 126
+    validations:
+      required: true
+  - type: input
+    id: operating_system
+    attributes:
+      label: Operating system
+      placeholder: For example, Windows 11
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Content source
+      options:
+        - Local HTML opened from the popup
+        - Current browser page
+        - Built-in multi-page example
+        - Built-in long-page example
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Open or load
+        - Select or edit text
+        - Move, resize, or layout
+        - Page navigation or thumbnails
+        - Draft, save, undo, or redo
+        - HTML export
+        - PDF export
+        - Preview or fullscreen
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the smallest deterministic sequence.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include the affected page number for PDF problems.
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Redacted sample or screenshots
+      description: Drag in an anonymized minimal file or screenshots. Never upload private business content.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console errors or diagnostics
+      render: shell

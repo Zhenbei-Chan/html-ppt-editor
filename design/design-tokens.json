@@ -38,9 +38,9 @@
   "radius": {
     "xs": "4px",
     "sm": "6px",
-    "md": "10px",
-    "lg": "16px",
-    "xl": "20px"
+    "md": "8px",
+    "lg": "8px",
+    "xl": "8px"
   },
   "spacing": {
     "xxs": "2px",
@@ -57,18 +57,21 @@
     "popup": "0 24px 60px rgba(0, 0, 0, 0.35)"
   },
   "layout": {
-    "appMinWidth": "1280px",
-    "topBarHeight": "56px",
+    "appMinWidth": "1024px",
+    "topBarHeight": "48px",
     "statusBarHeight": "32px",
-    "sideWorkspaceWidth": "392px",
-    "toolRailWidth": "72px",
-    "propertyPanelWidth": "320px",
-    "toolButtonSize": "40px",
-    "canvasPadding": "32px"
+    "slideRailWidth": "144px",
+    "slideRailCollapsedWidth": "36px",
+    "toolRailWidth": "56px",
+    "propertyPanelWidth": "280px",
+    "propertyPanelMinWidth": "248px",
+    "propertyPanelMaxWidth": "320px",
+    "toolButtonSize": "36px",
+    "canvasPadding": "16px"
   },
   "states": {
-    "selectedBorder": "1.5px solid #1677FF",
-    "editingBorder": "1.5px dashed #FF8A00",
+    "selectedBorder": "2px solid #1677FF",
+    "editingBorder": "2px dashed #FF8A00",
     "resizeHandleSize": "8px",
     "resizeHandleRadius": "2px"
   }

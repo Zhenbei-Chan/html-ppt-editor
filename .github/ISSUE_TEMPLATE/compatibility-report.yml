@@ -1,0 +1,90 @@
+name: HTML compatibility report
+description: Help validate a real, anonymized HTML slide deck or long page.
+title: "[Compatibility] "
+labels:
+  - compatibility
+  - testing
+body:
+  - type: markdown
+    attributes:
+      value: |
+        These reports build the 15-sample compatibility matrix for 1.1. A failed result is useful. Do not upload confidential content.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: The report and every attachment are anonymized and safe to publish.
+          required: true
+        - label: I removed credentials, internal URLs, personal data, and proprietary assets.
+          required: true
+  - type: input
+    id: generator
+    attributes:
+      label: Generator or source
+      description: AI tool, slide framework, template, or hand-authored HTML.
+      placeholder: For example, Claude Code with a custom prompt
+    validations:
+      required: true
+  - type: dropdown
+    id: document_type
+    attributes:
+      label: Document type
+      options:
+        - Multi-page HTML presentation
+        - Single-page HTML presentation
+        - Long HTML report
+        - Mixed or custom navigation
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: Page count and approximate file size
+      placeholder: For example, 18 pages and 4.8 MB
+    validations:
+      required: true
+  - type: checkboxes
+    id: structure
+    attributes:
+      label: Content characteristics
+      options:
+        - label: Normal document flow
+        - label: Absolute or fixed positioning
+        - label: Flexbox or Grid
+        - label: External fonts or icon fonts
+        - label: Remote images, CSS, or scripts
+        - label: Navigation buttons or keyboard paging
+        - label: Animations, Canvas, SVG, or charts
+        - label: Tables or ordered lists
+  - type: textarea
+    id: results
+    attributes:
+      label: Test result
+      description: Report open, edit, undo, preview, HTML export, and PDF export results.
+      placeholder: |
+        Open:
+        Text edit:
+        Move or resize:
+        Undo or draft:
+        Preview:
+        HTML export:
+        PDF export:
+    validations:
+      required: true
+  - type: textarea
+    id: differences
+    attributes:
+      label: Visual or interaction differences
+      description: Include page numbers and expected versus actual behavior.
+  - type: textarea
+    id: sample
+    attributes:
+      label: Optional redacted sample
+      description: Attach a minimal reproducible HTML file only when it is safe to publish.
+  - type: checkboxes
+    id: usability
+    attributes:
+      label: Usability testing
+      options:
+        - label: I am willing to join a short moderated usability test.
